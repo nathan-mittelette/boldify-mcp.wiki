@@ -1,5 +1,3 @@
-# MCP — Local Install
-
 Run the Boldify MCP server as a local binary on macOS or Linux.
 
 ---
