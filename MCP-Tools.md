@@ -1,5 +1,3 @@
-# MCP — Tools
-
 The Boldify MCP server exposes one tool.
 
 ---
