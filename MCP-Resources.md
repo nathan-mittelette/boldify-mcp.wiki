@@ -1,5 +1,3 @@
-# MCP — Resources
-
 The Boldify MCP server exposes two static resources. Read them before calling the `convert` tool to know exactly which symbols are accepted.
 
 ---
