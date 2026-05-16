@@ -1,5 +1,3 @@
-# Boldify — Wiki
-
 **Boldify** converts Markdown or HTML text into Unicode-formatted text (bold, italic, strikethrough, underline, highlight) — the kind of rich formatting you can paste directly into LinkedIn posts, Slack messages, Twitter, and other platforms that do not support native markup rendering.
 
 ---
