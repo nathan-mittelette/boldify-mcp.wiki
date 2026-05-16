@@ -4,7 +4,7 @@
 
 **MCP Server**
 - [Overview](MCP-Overview)
-- [Local Install](MCP-Local-Install)
+- [Local Install](MCP-Local)
 - [Remote via HTTP](MCP-Remote)
 - [Tools](MCP-Tools)
 - [Resources](MCP-Resources)
