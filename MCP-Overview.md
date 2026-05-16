@@ -1,5 +1,3 @@
-# MCP — Overview
-
 The Boldify MCP server implements the [Model Context Protocol](https://modelcontextprotocol.io/) and exposes Unicode text formatting to any MCP-compatible AI assistant.
 
 ---
