@@ -1,5 +1,3 @@
-# REST API
-
 The Boldify HTTP API is available at `https://api.boldify.net`. It can be used directly without MCP.
 
 ---
