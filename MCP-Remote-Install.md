@@ -1,5 +1,3 @@
-# MCP — Remote via HTTP
-
 Connect to the hosted Boldify MCP server — no installation required.
 
 **Endpoint:** `https://api.boldify.net/mcp`
